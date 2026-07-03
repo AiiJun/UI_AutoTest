@@ -1,0 +1,17 @@
+- title: 检查用户名和密码都为空时，登录提示信息是否正确
+  data:
+    user_name: ""
+    pwd: ""
+  except_msg: 登录信息有误
+
+- title: 检查用户名为空，密码不为空时，登录提示信息是否正确
+  data:
+    user_name: ""
+    pwd: 123456789
+  except_msg: 登录信息有误
+
+- title: 检查用户名和密码都正确时，登录是否成功
+  data:
+    user_name: zhangsan
+    pwd: qlwesy705231
+  except_msg: 张三1

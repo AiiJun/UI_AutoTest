@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1347","检查用户名为空，密码不为空时，登录提示信息是否正确","case.logintest","2026-07-04","passed","2026-07-04","","test_login","",""
+"","6411","检查用户名和密码都正确时，登录是否成功","case.logintest","2026-07-04","failed","2026-07-04","","test_login","",""
+"","2922","检查用户名和密码都为空时，登录提示信息是否正确","case.logintest","2026-07-04","passed","2026-07-04","","test_login","",""

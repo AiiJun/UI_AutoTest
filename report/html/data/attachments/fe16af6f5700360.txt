@@ -1,0 +1,2 @@
+[32mINFO    [0m root:test_login.py:15 开始执行测试用例：检查用户名和密码都正确时，登录是否成功,数据：{'title': '检查用户名和密码都正确时，登录是否成功', 'data': {'user_name': 'zhangsan', 'pwd': 'qlwesy705231'}, 'except_msg': '张三1'}
+[32mINFO    [0m root:login_page.py:21 打开首页，地址：https://www.wangdanatest.top/
